@@ -51,9 +51,18 @@ Using many video frames instead of one makes the match robust to blur and head p
 
 ```bash
 pip install -r requirements.txt
-pip install rapidocr --no-deps   # OCR engine (no-deps avoids a 2nd OpenCV copy)
-python download_models.py        # downloads the two ONNX models into ./models
 ```
+
+The two face models are included in `models/`. If they are missing, run `python download_models.py`.
+Install only one OpenCV package. If `opencv-python` is already installed, either keep it and
+install rapidocr with `pip install rapidocr --no-deps`, or uninstall it and use
+`opencv-python-headless` from requirements.txt.
+
+### Deploy on Streamlit Community Cloud
+1. Push this repo to GitHub.
+2. Go to https://share.streamlit.io, click **Create app**, pick the repo, branch `main`,
+   and set the main file to `app.py`.
+3. Deploy. Documents are uploaded in the UI (the `documents/` folder is not in the repo).
 
 ## Run the UI
 

@@ -2,7 +2,7 @@
 documents/
 
 # pretrained models - get them with: python download_models.py
-models/*.onnx
+# models/*.onnx
 
 # Python
 __pycache__/

@@ -1,15 +1,8 @@
-opencv-python>=4.8
+# Use the headless OpenCV build only (works on Streamlit Cloud / servers and is what
+# rapidocr expects). If you also have "opencv-python" installed locally, keep just one.
+opencv-python-headless>=4.8
 numpy
 pandas
 streamlit>=1.40
-# OCR (document reading). Install rapidocr itself with:  pip install rapidocr --no-deps
-# (its normal install pulls opencv-python-headless, which conflicts with opencv-python)
 onnxruntime
-omegaconf
-colorlog
-pyclipper
-shapely
-six
-tqdm
-requests
-PyYAML
+rapidocr
