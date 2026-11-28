@@ -1,0 +1,17 @@
+# personal identity documents - never commit
+documents/
+
+# pretrained models - get them with: python download_models.py
+models/*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# outputs / editor
+*.mp4
+*.avi
+*.webm
+.vscode/
