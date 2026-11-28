@@ -62,7 +62,7 @@ install rapidocr with `pip install rapidocr --no-deps`, or uninstall it and use
 1. Push this repo to GitHub.
 2. Go to https://share.streamlit.io, click **Create app**, pick the repo, branch `main`,
    and set the main file to `app.py`.
-3. Deploy. Documents are uploaded in the UI (the `documents/` folder is not in the repo).
+3. Deploy. Step 3 uses the document images committed in the `documents/` folder.
 
 ## Run the UI
 
@@ -73,9 +73,10 @@ python -m streamlit run app.py
 1. **Step 1:** upload one or more photos of the person.
 2. **Step 2:** upload the video and click **Search person in video**. You get the appearance
    segments (start/end time, similarity, box), thumbnails, a timeline and an annotated video.
-3. **Step 3:** upload passport/ID-card images, or put them in the `documents/` folder. The
-   app compares the person's face from the video with each document, ranks the documents,
-   and shows the matching identity (name, nationality, date of birth ...).
+3. **Step 3:** the app compares the reference photo from step 1 with the face on every
+   document image in the `documents/` folder and shows only the documents that match, with
+   the document image and any fields it could read (passport MRZ / printed English text).
+   To add a person, put their document image in `documents/`.
 
 ## Command line
 
